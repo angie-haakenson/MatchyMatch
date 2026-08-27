@@ -243,6 +243,13 @@ const GAMES = [
     tag: 'Word',
     isNew: true,
   },
+  {
+    id: 'frogger',
+    name: 'Frogger',
+    description: 'Help the frog cross roads and rivers to reach the goal!',
+    tag: 'Arcade',
+    isNew: true,
+  },
 ]
 
 // Two-color gradients cycled across the grid, adapted from the Arcade
